@@ -1,38 +1,44 @@
-# Zaid Selmi
+<a href="https://zaid4kspr.github.io/engine-swap-audio/"><img src="hero.svg" width="100%" alt="Zaid Selmi. Backends in Node.js and TypeScript, AI agents, and a browser that revs."></a>
 
-I build backends in Node.js and TypeScript, and lately a lot of things with AI agents.
+### 🏎️ I taught a browser to sound like a different engine
 
-## Things I've built
+It pulls live rpm, load, pedal and boost out of a real car over Web Bluetooth, then synthesizes another engine through the speakers, sample by sample.
 
-**[Engine Swap Audio](https://zaid4kspr.github.io/engine-swap-audio/)** makes a car sound like a different engine.
-- Reads live rpm, load, pedal and boost from the car over Web Bluetooth
-- Synthesizes the sound in real time in an AudioWorklet, with 38 engine profiles
-- Predicts rpm up to 150 ms ahead to hide the Bluetooth audio delay
-- Learned a private adapter protocol from a Bluetooth capture
+- **38 engines**, generated in an AudioWorklet
+- Bluetooth audio lags, so it **predicts the rpm up to 150 ms ahead**
+- One adapter spoke a private protocol, so the app **learned it from a Bluetooth capture**
 
-**Permission service.** Replaced a slow Keycloak check with direct SQL. 10 times faster, down to 8 ms per request.
-`Node.js` `TypeScript` `PostgreSQL` `GraphQL` `gRPC`
+**[▶ Start an engine](https://zaid4kspr.github.io/engine-swap-audio/)** · no car needed, there's a demo mode
 
-**Real-time order pipeline** for an in-store point of sale.
-`NestJS` `Kafka` `Redis`
+### ⚡ I made a permission check 10 times faster
 
-**LLM assistant** that drafts replies using vector search over past conversations. A person approves each one.
-`Node.js` `RAG` `LLM`
+<img src="race.svg" width="100%" alt="The new check finishes ten times for every one of the old check, at 8 ms per request">
 
-**Subscription store migration** from BigCommerce to Shopify, with a nightly pipeline moving 100,000+ orders to BigQuery.
-`TypeScript` `Shopify` `Azure` `BigQuery`
+Every request waited on Keycloak. I swapped that for my own service with direct SQL. The race above is to scale.
 
-**Delivery platform** handling thousands of parcels a day, with live driver tracking.
-`Node.js` `MongoDB` `Microservices`
+### 📦 I moved in-store orders to real time
 
-## Toolbox
+<img src="pipeline.svg" width="100%" alt="Order pipeline from shop floor to Kafka to Redis to checkout">
+
+### 🧪 Also from the workshop
 
 | | |
 |---|---|
-| **Backend** | Node.js, TypeScript, NestJS, Express, GraphQL, gRPC, Kafka |
-| **Data** | PostgreSQL, MongoDB, Redis, BigQuery |
-| **AI** | LLM integration, RAG, Claude Code, MCP, multi-agent workflows |
-| **Cloud** | AWS, Azure, Docker, Kubernetes, CI/CD |
-| **Frontend** | React, Next.js, Web Audio, Web Bluetooth |
+| 🤖 **LLM care assistant** | Drafts replies from past conversations with vector search. A human always has the last word. |
+| 🛒 **Store transplant** | BigCommerce to Shopify, with thousands of live subscriptions carried over. |
+| 🌙 **Night shift** | A job that moves 100,000+ orders to BigQuery while everyone sleeps. |
+| 🛵 **Delivery platform** | Thousands of parcels a day, hundreds of drivers, tracked live. |
 
-[LinkedIn](https://www.linkedin.com/in/zaid-selmi-b45a83135)
+<details>
+<summary><b>🧰 Open the toolbox</b></summary>
+<br>
+
+**Backend** Node.js, TypeScript, NestJS, Express, GraphQL, gRPC, Kafka<br>
+**Data** PostgreSQL, MongoDB, Redis, BigQuery<br>
+**AI** RAG, LLM integration, Claude Code, MCP, multi-agent workflows<br>
+**Cloud** AWS, Azure, Docker, Kubernetes, CI/CD<br>
+**Browser** React, Next.js, Web Audio, Web Bluetooth
+
+</details>
+
+<p align="center"><a href="https://www.linkedin.com/in/zaid-selmi-b45a83135">LinkedIn</a></p>
